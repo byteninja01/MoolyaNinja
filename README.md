@@ -1,6 +1,8 @@
 # Moolya AI — Multilingual Shopping Intelligence Platform
 
-Moolya AI is an India-first, multilingual shopping intelligence platform.
+Short Video at : https://www.youtube.com/@AlphaX_16
+
+Moolya AI is a multilingual shopping intelligence platform.
 It is **not** an e-commerce marketplace and does **not** own product inventory.
 
 Instead, customers describe what they want in natural language (English, Hindi, or Hinglish) via **text or voice**. Moolya extracts structured shopping intent, searches across external e-commerce discovery providers, performs cross-merchant entity resolution and exact price calculations, explains product value with auditable specification evidence, synthesizes Indic spoken audio, and safely redirects customers to verified merchants.
