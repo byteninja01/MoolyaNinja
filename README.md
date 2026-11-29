@@ -2,6 +2,8 @@
 
 Short Video at : https://www.youtube.com/@AlphaX_16
 
+How BUILT : 
+
 Moolya AI is a multilingual shopping intelligence platform.
 It is **not** an e-commerce marketplace and does **not** own product inventory.
 
