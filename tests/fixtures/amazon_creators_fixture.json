@@ -1,0 +1,93 @@
+{
+  "SearchResult": {
+    "TotalResultCount": 3,
+    "Items": [
+      {
+        "ASIN": "B0CZDLT2S3",
+        "DetailPageURL": "https://www.amazon.in/dp/B0CZDLT2S3",
+        "ItemInfo": {
+          "Title": {
+            "DisplayValue": "OnePlus Nord CE 4 5G (Dark Chrome, 8GB RAM, 128GB Storage)"
+          },
+          "ByLineInfo": {
+            "Brand": {
+              "DisplayValue": "OnePlus"
+            }
+          }
+        },
+        "Offers": {
+          "Listings": [
+            {
+              "Price": {
+                "Amount": 24999.0,
+                "Currency": "INR"
+              },
+              "DeliveryInfo": {
+                "IsFreeShippingEligible": true
+              },
+              "Availability": {
+                "Type": "InStock"
+              }
+            }
+          ]
+        },
+        "CustomerReviews": {
+          "StarRating": {
+            "Value": 4.4
+          },
+          "Count": 3420
+        },
+        "Images": {
+          "Primary": {
+            "Large": {
+              "URL": "https://m.media-amazon.com/images/I/71XNekaO4AL._SL1500_.jpg"
+            }
+          }
+        }
+      },
+      {
+        "ASIN": "B0CZDLT2S4",
+        "DetailPageURL": "https://www.amazon.in/dp/B0CZDLT2S4",
+        "ItemInfo": {
+          "Title": {
+            "DisplayValue": "OnePlus Nord CE 4 5G (Celadon Marble, 8GB RAM, 256GB Storage)"
+          },
+          "ByLineInfo": {
+            "Brand": {
+              "DisplayValue": "OnePlus"
+            }
+          }
+        },
+        "Offers": {
+          "Listings": [
+            {
+              "Price": {
+                "Amount": 26999.0,
+                "Currency": "INR"
+              },
+              "DeliveryInfo": {
+                "IsFreeShippingEligible": true
+              },
+              "Availability": {
+                "Type": "InStock"
+              }
+            }
+          ]
+        },
+        "CustomerReviews": {
+          "StarRating": {
+            "Value": 4.5
+          },
+          "Count": 1120
+        },
+        "Images": {
+          "Primary": {
+            "Large": {
+              "URL": "https://m.media-amazon.com/images/I/71XNekaO4BL._SL1500_.jpg"
+            }
+          }
+        }
+      }
+    ]
+  }
+}

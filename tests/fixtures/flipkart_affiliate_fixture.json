@@ -1,0 +1,52 @@
+{
+  "products": [
+    {
+      "productBaseInfo": {
+        "productIdentifier": {
+          "productId": "MOBGZ7Z2F5G6G7G8"
+        },
+        "productAttributes": {
+          "title": "Samsung Galaxy M35 5G (Moonlight Blue, 128 GB) (8 GB RAM)",
+          "productBrand": "Samsung",
+          "productUrl": "https://www.flipkart.com/samsung-galaxy-m35-5g-moonlight-blue-128-gb/p/itm12345?affid=testtag",
+          "imageUrls": {
+            "400x400": "https://rukminim2.flixcart.com/image/400/400/sam_m35.jpg"
+          },
+          "sellingPrice": {
+            "amount": 21499.0,
+            "currency": "INR"
+          },
+          "maximumRetailPrice": {
+            "amount": 24499.0,
+            "currency": "INR"
+          },
+          "inStock": true
+        }
+      }
+    },
+    {
+      "productBaseInfo": {
+        "productIdentifier": {
+          "productId": "MOBGZ7Z2F5G6G7G9"
+        },
+        "productAttributes": {
+          "title": "Realme 12 Pro 5G (Submarine Blue, 128 GB) (8 GB RAM)",
+          "productBrand": "Realme",
+          "productUrl": "https://www.flipkart.com/realme-12-pro-5g/p/itm67890?affid=testtag",
+          "imageUrls": {
+            "400x400": "https://rukminim2.flixcart.com/image/400/400/realme_12.jpg"
+          },
+          "sellingPrice": {
+            "amount": 23999.0,
+            "currency": "INR"
+          },
+          "maximumRetailPrice": {
+            "amount": 29999.0,
+            "currency": "INR"
+          },
+          "inStock": true
+        }
+      }
+    }
+  ]
+}

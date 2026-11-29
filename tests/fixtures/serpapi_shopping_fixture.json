@@ -1,0 +1,48 @@
+{
+  "search_metadata": {
+    "status": "Success",
+    "engine": "google_shopping",
+    "country": "in"
+  },
+  "shopping_results": [
+    {
+      "position": 1,
+      "title": "OnePlus Nord CE 4 5G (Dark Chrome, 8GB RAM, 128GB Storage)",
+      "link": "https://www.amazon.in/dp/B0CZDLT2S3",
+      "product_link": "https://www.google.com/shopping/product/1234567890",
+      "product_id": "1234567890",
+      "source": "Amazon.in",
+      "price": "₹24,999.00",
+      "extracted_price": 24999.0,
+      "rating": 4.4,
+      "reviews": 3420,
+      "thumbnail": "https://serpapi.example.com/thumbnails/op_ce4.jpg",
+      "delivery": "Free delivery"
+    },
+    {
+      "position": 2,
+      "title": "Samsung Galaxy M35 5G (Daybreak Blue, 8GB RAM, 128GB Storage)",
+      "link": "https://www.flipkart.com/samsung-galaxy-m35-5g/p/itm12345",
+      "product_id": "9876543210",
+      "source": "Flipkart",
+      "price": "₹21,499.00",
+      "extracted_price": 21499.0,
+      "rating": 4.2,
+      "reviews": 1890,
+      "thumbnail": "https://serpapi.example.com/thumbnails/sam_m35.jpg",
+      "delivery": "₹99 delivery"
+    },
+    {
+      "position": 3,
+      "title": "Motorola Edge 50 Fusion (8GB RAM, 128GB Storage)",
+      "link": "https://www.flipkart.com/motorola-edge-50-fusion/p/itm67890",
+      "product_id": "4567891230",
+      "source": "Flipkart",
+      "price": "₹22,999.00",
+      "extracted_price": 22999.0,
+      "rating": 4.3,
+      "reviews": 4120,
+      "thumbnail": "https://serpapi.example.com/thumbnails/moto_edge50.jpg"
+    }
+  ]
+}
